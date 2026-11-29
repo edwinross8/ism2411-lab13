@@ -50,3 +50,15 @@ print(df['region'].value_counts())
 
 
 
+# Exercise 7: Select columns
+
+sales_subset = df[['region', 'product', 'revenue']]
+
+print(sales_subset.shape)
+
+
+# Exercise 8: Save the explored data
+
+df.to_csv('data/explored.csv', index=False)
+
+print("File saved successfully.")
