@@ -1,2 +1,5 @@
-# ism2411-lab13
-lab 13
+# ISM2411 Lab 13 — First DataFrame — Retail Sales Explorer
+
+Name: Edwin Ross
+
+Run: python explore.py
