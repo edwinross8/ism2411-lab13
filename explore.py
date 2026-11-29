@@ -1,6 +1,20 @@
 # Edwin Ross
 # Lab 13
-# 11 / 16 2026
+# 11 / 16 / 2026
+
+
+# Self-Assessment
+
+# 1- Boolean filters check each row against a condition and
+# only keep the rows where the condition is true
+
+# 2- df["revenue"] returns a Series, while df[["revenue"]]
+# returns a DataFrame. This matters when code needs a DataFrame
+# instead of a single column
+
+# 3- Pandas makes it easy to look through large amounts of data
+# quickly and perform repetitive operations without having to
+# manually do everything in Excel
 
 
 import pandas as pd
